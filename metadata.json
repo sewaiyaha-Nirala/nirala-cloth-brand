@@ -1,0 +1,6 @@
+{
+  "name": "NIRALA CLOTH BRAND",
+  "description": "Premium luxury fashion and clothing brand featuring an AI shopping assistant, 360-degree views, admin panel, and seamless responsive checkout.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
